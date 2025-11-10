@@ -24,7 +24,7 @@ Designed for compatibility with both classical and quantum solvers, the method i
 
 ## 📦 Dataset
 
-<img src="./screenshots/dataset.png" alt="Dataset" width="50%"/>
+<img src="./screenshots/dataset.png" alt="Dataset" width="100%"/>
 
 We conduct our experiments using the publicly available Server Machine Dataset (SMD) [1]. It contains five weeks of data from 28 different machines, collected from a large
 internet company. With its size and scope, SMD is one of the biggest datasets for anomaly detection in multivariate time series (MVT). The machines are grouped into three clusters,
@@ -33,7 +33,7 @@ Median = 11.0, SD = 238.3), indicating the presence of rare but extremely long a
 
 ## 📈 Results
 
-<img src="./screenshots/comparison_baselines.png" alt="Baseline Comparison" width="50%"/>
+<img src="./screenshots/comparison_baselines.png" alt="Baseline Comparison" width="100%"/>
 
 Notably, while SA currently provides the best overall trade off between precision and recall, QA achieves highly competitive results and offers a viable alternative- particularly
 when recall and balanced accuracy are the top priorities. This suggests that QUBO-based methods are not only viable for anomaly detection, but may also be promising candidates
