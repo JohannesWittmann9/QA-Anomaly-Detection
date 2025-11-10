@@ -1,4 +1,4 @@
-# Quantum Annelaing Anomaly Detection
+# Quantum Annelaing Anomaly Detection 🔬⚛️ 
 
 ## 🧠 Overview
 
@@ -21,6 +21,36 @@ Designed for compatibility with both classical and quantum solvers, the method i
 3. **QUBO Formulation**: Anomaly detection is framed as a global optimization problem using QUBO.
 4. **Optimization**: Solved using classical (Simulated Annealing) and quantum (Quantum Annealing) techniques.
 5. **Evaluation**: Performance assessed using precision, recall, F1 score, balanced accuracy, and confusion matrices.
+
+## 📦 Dataset
+
+<img src="./screenshots/dataset.png" alt="Dataset" width="50%"/>
+
+We conduct our experiments using the publicly available Server Machine Dataset (SMD) [1]. It contains five weeks of data from 28 different machines, collected from a large
+internet company. With its size and scope, SMD is one of the biggest datasets for anomaly detection in multivariate time series (MVT). The machines are grouped into three clusters,
+each consisting of 38 dimensions and an overall anomaly ratio of 4.16%. Describing anomalies in a more detailed fashion, we notice anomaly lengths are highly skewed (Mean = 90.1,
+Median = 11.0, SD = 238.3), indicating the presence of rare but extremely long anomalies.
+
+## 📈 Results
+
+<img src="./screenshots/comparison_baselines.png" alt="Baseline Comparison" width="50%"/>
+
+Notably, while SA currently provides the best overall trade off between precision and recall, QA achieves highly competitive results and offers a viable alternative- particularly
+when recall and balanced accuracy are the top priorities. This suggests that QUBO-based methods are not only viable for anomaly detection, but may also be promising candidates
+for low-latency or constrained-computation settings, where quantum annealers could provide hardware acceleration.
+Despite some performance variance across individual machines due to differing anomaly patterns, QA consistently detects anomalies well, indicating good generalizability across
+heterogeneous systems. The strong performance of QA without solver-specific tuning highlights the potential of QUBO
+based anomaly detection as a scalable and future-proof solution, especially as quantum hardware continues to improve.
+
+
+![Machine comparison](./screenshots/comparison_machines.png)
+
+These results indicate that QA can match SA on machines with clearer patterns but may be more sensitive to noise
+if subtle signal variations, highlighting the importance of per-machine feature behavior and anomaly density. Notably,
+several machines show that tuning hyperparameter, such as  window size or the number of features, can yield improved
+results, especially when they are aligned with the machine’s anomaly density or feature structure. This suggests that a one
+size-fits-all configuration may not be optimal. At the same time, our findings demonstrate that our QUBO-based approach
+can significantly outperform classical baselines on individual machines.
 
 ## 🧮 Technologies Used
 
@@ -223,6 +253,14 @@ under [evaluation_plots](./evaluation_plots).
 ## Contribution
 
 This project was in our practical course _Quantum Computing Programming_ at _LMU_.
+
+## References
+
+[1] Ya Su, Youjian Zhao, Chenhao Niu, Rong Liu, Wei Sun, and Dan Pei.
+ Robust anomaly detection for multivariate time series through stochastic
+ recurrent neural network. In Proceedings of the 25th ACM SIGKDD
+ international conference on knowledge discovery & data mining, pages
+ 2828–2837, 2019.
 
 
 
