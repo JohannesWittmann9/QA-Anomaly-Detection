@@ -1,0 +1,14 @@
+dwave-ocean-sdk
+numpy
+luna-quantum
+ipywidgets
+python-dotenv
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+umap
+dwave-neal
+psutil
+umap-learn

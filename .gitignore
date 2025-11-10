@@ -1,0 +1,14 @@
+.venv
+/venv
+.DS_Store
+/QUBO/myVenv
+/QUBO/requirements.txt
+/Baselines_Metrics/myVenv
+/Baselines_Metrics/requirements.txt
+data/processed/vectors/*.npy
+/data/myVenv
+.env
+.idea
+__pycache__
+/logs
+*log.json
